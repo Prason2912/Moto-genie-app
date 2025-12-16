@@ -86,7 +86,7 @@ This project is a **collaborative team effort**, managed and developed using **G
 
 ## 📧 Contact
 
-For any questions or inquiries, feel free to reach out via email: **darshhwork@gmail.com**
+For any questions or inquiries, feel free to reach out via email: **prasonwork@gmail.com**
 
 ---
 
